@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebDev | Разработка сайтов</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-container">
+            <a href="#portfolio" class="logo">Web<span>Dev</span></a>
+            <nav class="nav">
+                <a href="#services">Услуги</a>
+                <a href="#portfolio">Портфолио</a>
+                <a href="#cta">Контакты</a>
+            </nav>
+            <a href="#cta" class="btn btn-outline">Связаться</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-badge">Разработка сайтов премиум уровня</div>
+            <h1 class="hero-title">Создаю сайты, которые <span class="neon-text">окупаются</span> и приводят клиентов</h1>
+            <p class="hero-subtitle">Чистый код, убойный дизайн и максимальная скорость. Никакой воды — только результат для вашего бизнеса.</p>
+            <div class="hero-btns">
+                <a href="#portfolio" class="btn btn-primary">Смотреть работы</a>
+                <a href="#services" class="btn btn-outline">Что я делаю</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Что я делаю <span class="neon-text">профессионально</span></h2>
+            
+            <div class="services-grid">
+                <div class="service-card featured">
+                    <div class="card-glow"></div>
+                    <div class="service-icon"><i class="fa-solid fa-rocket"></i></div>
+                    <h3>Разработка Landing Page</h3>
+                    <p class="service-desc">Одностраничный сайт с высокой конверсией. Полное погружение в ваш бизнес, уникальный дизайн, адаптация под мобилки и базовая SEO-оптимизация.</p>
+                    <div class="service-price">от 50 000 ₸</div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-wrench"></i></div>
+                    <h3>Доработка и исправление сайтов</h3>
+                    <p class="service-desc">Правка верстки, исправление багов, ускорение загрузки, замена текста/картинок или добавление новых блоков на ваш готовый сайт.</p>
+                    <div class="service-price">от 20 000 ₸</div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+                    <h3>Верстка из Figma</h3>
+                    <p class="service-desc">Перенос вашего готового дизайна в идеальный, пиксель-в-пиксель код (HTML/CSS/JS). Все будет летать и открываться на любом утюге.</p>
+                    <div class="service-price">от 60 000 ₸</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Последние <span class="neon-text">кейсы</span></h2>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <div class="portfolio-img">
+                        <img src="img/the-rustic-table.png" alt="Скриншот сайта ресторана" class="portfolio-screenshot">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Сайт для премиум-ресторана</h3>
+                        <p>Маркетинг-дизайн • Адаптивная верстка • Высокая конверсия</p>
+                        <a href="https://vastent.github.io/the-rustic-table/" class="portfolio-link">Смотреть проект <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <div class="portfolio-img">
+                        <img src="img/monochrome-cuts.png" alt="Скриншот сайта барбершопа" class="portfolio-screenshot">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Лэндинг для барбершопа</h3>
+                        <p>Индивидуальный стиль • Анимации • Интеграция онлайн-записи</p>
+                        <a href="https://vastent.github.io/monochrome-cuts-barbershop/" class="portfolio-link">Смотреть проект <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <div class="portfolio-img">
+                        <img src="img/the-daily-grind.png" alt="Скриншот сайта ресторана 2" class="portfolio-screenshot">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Сайт для ресторана</h3>
+                        <p>UI/UX Проектирование • Чистый JS • Высокая скорость (SPA)</p>
+                        <a href="https://vastent.github.io/the-daily-grind-cafe/" class="portfolio-link">Смотреть проект <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <div class="portfolio-img">
+                        <img src="img/just-coffee.png" alt="Скриншот сайта кофейни" class="portfolio-screenshot">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Сайт для кофейни</h3>
+                        <p>Электронная коммерция • Корзина товаров • Интеграция оплаты</p>
+                        <a href="https://vastent.github.io/just-coffee-landing/" class="portfolio-link">Смотреть проект <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <div class="portfolio-item">
+                    <div class="portfolio-img">
+                        <img src="img/knockout.png" alt="Скриншот сайта боксерской экипировки" class="portfolio-screenshot">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Промо-страница боксерского бренда</h3>
+                        <p>Landing Page • Современный стиль • SPA</p>
+                        <a href="https://vastent.github.io/knockout-shop/" class="portfolio-link">Смотреть проект <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cta" class="cta">
+        <div class="container cta-container">
+            <h2 class="cta-title">Готовы запустить проект, который <span class="neon-text">принесет прибыль</span>?</h2>
+            <p class="cta-desc">Обсудим детали, посчитаем смету и сделаем пушку. Пишите в удобный мессенджер.</p>
+            <div class="cta-links">
+                <a href="https://wa.me/77473413744" target="_blank" class="btn btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                <a href="https://instagram.com/tu_primer.1" target="_blank" class="btn btn-instagram"><i class="fa-brands fa-instagram"></i> Instagram</a>
+                <a href="https://t.me/vastenta" target="_blank" class="btn btn-telegram"><i class="fa-brands fa-telegram"></i> Telegram</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 WebDev. Все права защищены.</p>
+            <p>Сделано с качеством.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
